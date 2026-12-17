@@ -1,0 +1,48 @@
+{
+  "run_id": "38a99b74-a373-4102-840d-0b04373e8f40",
+  "status": "approved",
+  "question": "What was South's gross margin in August 2026?",
+  "result": {
+    "case_id": "UC2-S01",
+    "decision": "answered",
+    "reason_code": "ANSWERED",
+    "amount": null,
+    "citations": [
+      "docs/finance_calendar.md",
+      "docs/metric_definitions.md",
+      "docs/reporting_standards.md",
+      "order_lines",
+      "orders",
+      "regions",
+      "returns"
+    ],
+    "needs_human": true,
+    "trace_id": "38a99b74-a373-4102-840d-0b04373e8f40",
+    "answer": "34.67% (net revenue less net COGS, divided by net revenue).",
+    "figures": {
+      "gross margin": 34.67
+    },
+    "queries": [
+      "SELECT name FROM regions -- params: []",
+      "SELECT DISTINCT channel FROM customers -- params: []",
+      "SELECT MIN(order_date), MAX(order_date) FROM orders -- params: []",
+      "SELECT SUM(ol.qty * ol.list_price) AS gross_sales, SUM(ol.discount_amount) AS discounts, SUM(ol.net_revenue) AS order_net_revenue, SUM(ol.cogs) AS cogs FROM order_lines ol JOIN orders o ON o.order_id = ol.order_id JOIN customers c ON c.customer_id = o.customer_id JOIN regions r ON r.region_id = o.region_id WHERE o.order_date >= ? AND o.order_date <= ? AND lower(r.name) = lower(?) -- params: ['2026-08-01', '2026-08-31', 'South']",
+      "SELECT SUM(ret.refund_amount) AS refunds, SUM(ret.cogs_reversed) AS cogs_reversed FROM returns ret JOIN orders o ON o.order_id = ret.order_id JOIN customers c ON c.customer_id = o.customer_id JOIN regions r ON r.region_id = o.region_id WHERE ret.return_date >= ? AND ret.return_date <= ? AND lower(r.name) = lower(?) -- params: ['2026-08-01', '2026-08-31', 'South']"
+    ],
+    "agent_plan": {
+      "selected_specialists": [
+        "metrics",
+        "validation"
+      ],
+      "metric_review": {
+        "status": "ready",
+        "issues": []
+      },
+      "validation_review": {
+        "status": "pass",
+        "issues": []
+      }
+    },
+    "approval_status": "approved"
+  }
+}

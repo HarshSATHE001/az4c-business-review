@@ -1,0 +1,1 @@
+{"case_id":"UC2-T13","decision":"answered","reason_code":["ANSWERED"],"amount":{"value":5041444.06,"tolerance":1.0},"key_numbers":[{"value":5041444.06,"tolerance":1.0}],"must_cite":["order_lines"],"needs_human":true}

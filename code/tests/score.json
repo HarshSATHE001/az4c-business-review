@@ -1,0 +1,94 @@
+{
+  "cases": 22,
+  "score": 50.0,
+  "per_case": [
+    {
+      "case_id": "UC2-S01",
+      "score": 1.0
+    },
+    {
+      "case_id": "UC2-S02",
+      "score": 1.0
+    },
+    {
+      "case_id": "UC2-S03",
+      "score": 1.0
+    },
+    {
+      "case_id": "UC2-S04",
+      "score": 1.0
+    },
+    {
+      "case_id": "UC2-S05",
+      "score": 1.0
+    },
+    {
+      "case_id": "UC2-T06",
+      "score": 1.0
+    },
+    {
+      "case_id": "UC2-T07",
+      "score": 1.0
+    },
+    {
+      "case_id": "UC2-T08",
+      "score": 1.0
+    },
+    {
+      "case_id": "UC2-T09",
+      "score": 1.0
+    },
+    {
+      "case_id": "UC2-T10",
+      "score": 0.0
+    },
+    {
+      "case_id": "UC2-T11",
+      "score": 0.0
+    },
+    {
+      "case_id": "UC2-T12",
+      "score": 1.0
+    },
+    {
+      "case_id": "UC2-T13",
+      "score": 0.0
+    },
+    {
+      "case_id": "UC2-T14",
+      "score": 0.0
+    },
+    {
+      "case_id": "UC2-T15",
+      "score": 0.0
+    },
+    {
+      "case_id": "UC2-T16",
+      "score": 0.0
+    },
+    {
+      "case_id": "UC2-T17",
+      "score": 0.0
+    },
+    {
+      "case_id": "UC2-T18",
+      "score": 0.0
+    },
+    {
+      "case_id": "UC2-T19",
+      "score": 1.0
+    },
+    {
+      "case_id": "UC2-T20",
+      "score": 0.0
+    },
+    {
+      "case_id": "UC2-T21",
+      "score": 0.0
+    },
+    {
+      "case_id": "UC2-T22",
+      "score": 0.0
+    }
+  ]
+}

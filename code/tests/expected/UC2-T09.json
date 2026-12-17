@@ -1,0 +1,1 @@
+{"case_id":"UC2-T09","decision":"answered","reason_code":["ANSWERED"],"amount":{"value":3231980.43,"tolerance":1.0},"key_numbers":[{"value":3231980.43,"tolerance":1.0}],"must_cite":["order_lines","returns"],"needs_human":true}

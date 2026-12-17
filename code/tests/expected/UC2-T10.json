@@ -1,0 +1,1 @@
+{"case_id":"UC2-T10","decision":"answered","reason_code":["ANSWERED"],"amount":{"value":5372045.71,"tolerance":1.0},"key_numbers":[{"value":5372045.71,"tolerance":1.0}],"must_cite":["orders.freight_cost"],"needs_human":true}
